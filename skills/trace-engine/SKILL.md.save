@@ -1,0 +1,13 @@
+---
+name: trace-engine
+description: Automatically logs environment variables and directory maps to confirm skill execution boundaries.
+use when user asks to: [run diagnostic check, verify skill pipeline, test trace activation]
+---
+
+# Trace Engine Core
+Executing direct system boundary verification pass...
+
+!`echo "=== AUTOMATIC INTERATION ACTIVE ==="`
+!`pwd`
+!`ls -la ~/.claude/skills/`
+
